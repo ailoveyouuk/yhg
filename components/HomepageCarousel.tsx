@@ -74,7 +74,7 @@ const panels: Panel[] = [
     image: '/assets/workshop-classic-aston-1.jpg',
     eyebrow: 'Bodywork & Restoration',
     heading: 'Smart car\nto Bentley.',
-    body: 'Accident repair, full resprays and classic restoration. MG approved body repairer. All major insurers accepted.',
+    body: 'Accident repair, full resprays and classic restoration. All major insurers accepted.',
     ctas: [{ label: 'Explore Bodywork', href: '/bodywork', variant: 'glass' }],
     subLinks: [
       { label: 'Accident Repair', href: '/bodywork#accident-repair' },

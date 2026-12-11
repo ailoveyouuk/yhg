@@ -5,7 +5,7 @@ import PageCard from '@/components/PageCard';
 import { BUSINESS_ADDRESS, BUSINESS_PHONE, FOUNDED_YEAR, OPENING_HOURS_COMPACT, OWNER_NAME } from '@/data/business';
 import { pageMetadata } from '@/lib/seo';
 
-const ABOUT_DESCRIPTION = `Independent family garage in Yardley Hastings, Northamptonshire, established in ${FOUNDED_YEAR}. MG approved body repairer.`;
+const ABOUT_DESCRIPTION = `Independent family garage in Yardley Hastings, Northamptonshire, established in ${FOUNDED_YEAR}.`;
 
 export const metadata: Metadata = pageMetadata({
   title: 'About Us',
@@ -21,7 +21,6 @@ const values = [
 ];
 
 const credentials = [
-  { label: 'MG Approved Body Repairer', detail: 'Manufacturer-recognised bodywork quality' },
   { label: 'Subaru Specialist', detail: 'Extensive experience with Subaru models' },
   { label: 'Mitsubishi Specialist', detail: 'Extensive experience with Mitsubishi models' },
   { label: 'Insurance Approved', detail: 'Approved repairer for major insurers' },
@@ -81,7 +80,7 @@ export default function AboutPage() {
                   Our customers include private individuals, large fleet operators and major insurance companies. Whatever brings you to us, you will always be treated honestly and fairly. We give free estimates and explain all work clearly before we start.
                 </p>
                 <p>
-                  We are proud to be an MG-approved body repairer and to have built long-term relationships with Subaru, Mitsubishi and a number of major insurers.
+                  We are proud to have built long-term relationships with Subaru, Mitsubishi and a number of major insurers.
                 </p>
                 <p>
                   We have restored vehicles as old as 1918, and we are just as comfortable working on a brand new model fresh from the showroom. Everything from a Fiat 500 to a Bentley Continental Flying Spur has passed through our workshop.

@@ -5,8 +5,8 @@
 
 export const BUSINESS_NAME = 'Yardley Hastings Garage';
 
-/** Founding year — used for "Est. 1906" branding throughout the site. */
-export const FOUNDED_YEAR = 1906;
+/** Founding year — used for "Est. 1928" branding throughout the site. */
+export const FOUNDED_YEAR = 1928;
 
 /** Compact "Established" tagline used under the logo and in the footer. */
 export const ESTABLISHED_TAGLINE = `Est. ${FOUNDED_YEAR}`;

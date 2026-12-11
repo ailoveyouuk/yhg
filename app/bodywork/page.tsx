@@ -8,7 +8,7 @@ import { pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Bodywork & Restoration',
-  description: 'Accident repair, dents, resprays, classic restoration and structural metalwork at Yardley Hastings Garage. MG approved body repairer. All makes and models, Northamptonshire.',
+  description: 'Accident repair, dents, resprays, classic restoration and structural metalwork at Yardley Hastings Garage. All makes and models, Northamptonshire.',
   path: '/bodywork',
 });
 
@@ -33,7 +33,6 @@ function toAnchorId(cat: string) {
 }
 
 const approvals = [
-  { name: 'MG', detail: 'Approved Body Repairer' },
   { name: 'Subaru', detail: 'Regular Work Partner' },
   { name: 'Mitsubishi', detail: 'Regular Work Partner' },
   { name: 'Insurance', detail: 'Major Insurer Approved' },
@@ -83,11 +82,11 @@ export default function BodyworkPage() {
       {/* ─── Approvals strip ─── */}
       <section className="bg-white border-b border-[#EFEFEB]">
         <div className="max-w-7xl mx-auto px-8 lg:px-14 py-7">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 divide-y lg:divide-y-0 lg:divide-x divide-[#EFEFEB]">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 divide-y sm:divide-y-0 sm:divide-x divide-[#EFEFEB]">
             {approvals.map((a, i) => (
               <div
                 key={a.name}
-                className={`text-center ${i > 0 ? 'lg:pl-6 pt-6 lg:pt-0' : ''}`}
+                className={`text-center ${i > 0 ? 'sm:pl-6 pt-6 sm:pt-0' : ''}`}
               >
                 <div className="font-semibold text-[#111110] text-[15px] tracking-tight">{a.name}</div>
                 <div className="text-[#5A5A57] text-xs mt-1 tracking-wide">{a.detail}</div>

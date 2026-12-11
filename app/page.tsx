@@ -25,7 +25,6 @@ export default function Home() {
           <div className="flex flex-wrap items-center gap-x-10 gap-y-2">
             {[
               `Established ${FOUNDED_YEAR}`,
-              'MG Approved Body Repairer',
               'Insurance Approved',
               'Independent & Family Run',
             ].map((c) => (
